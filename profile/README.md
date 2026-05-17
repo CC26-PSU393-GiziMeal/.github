@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../Banner.png" alt="header" width="100%">
+  <img src="../Banner-2.png" alt="header" width="100%">
 </p>
 
 ## About Us
