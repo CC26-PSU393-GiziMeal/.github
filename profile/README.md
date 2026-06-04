@@ -4,9 +4,8 @@
 
 ## About Us
 <p align="justify">
-GiziMeal merupakan solusi cerdas berbasis aplikasi web yang dirancang untuk menjembatani bahan makanan yang tersedia dengan rekomendasi menu yang dapat langsung diterapkan, serta dilengkapi dengan informasi kandungan gizi. Dengan pendekatan ini, pengguna tidak hanya terbantu dalam menentukan menu masakan, tetapi juga mampu mengelola bahan makanan secara lebih efisien dan terarah.
+GiziMeal merupakan platform berbasis kecerdasan buatan yang dikembangkan untuk membantu masyarakat memahami kebutuhan gizi dan menerapkan pola makan sehat secara lebih praktis. Aplikasi ini memanfaatkan teknologi Computer Vision untuk mengidentifikasi bahan makanan melalui unggahan gambar, kemudian mengolah hasil identifikasi tersebut menjadi rekomendasi menu yang sesuai dengan bahan makanan yang tersedia. Selain menyediakan informasi kandungan gizi dan nilai Angka Kecukupan Gizi (AKG), GiziMeal juga dilengkapi fitur chatbot edukatif berbasis AI yang dapat memberikan informasi dan konsultasi gizi secara interaktif. Keunggulan utama GiziMeal terletak pada integrasi berbagai layanan dalam satu platform, mulai dari pengenalan bahan makanan otomatis, rekomendasi menu, penyajian informasi gizi, hingga edukasi gizi berbasis AI. Inovasi ini diharapkan dapat meningkatkan literasi gizi masyarakat, membantu pengambilan keputusan terkait konsumsi makanan, serta mendukung terwujudnya pola hidup sehat dan kesejahteraan yang berkelanjutan.
 </p>
-
 
 ## Our Team
 <div align="center">
